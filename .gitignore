@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.Python
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Modal
+.modal/
+
+# Hugging Face cache and downloaded datasets/models
+.cache/
+hf_cache/
+**/wikipedia/
+
+# Environment variables and secrets
+.env
+*.env
+HF_TOKEN
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Logs and benchmark outputs
+*.log
+results/
+
+
+.agents/
